@@ -1,0 +1,45 @@
+# Python environments and editor files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Publish split filenames only. Keep images, masks, and features local.
+/data/*
+!/data/splits/
+/data/splits/*
+!/data/splits/train.txt
+!/data/splits/val.txt
+!/data/splits/test.txt
+
+# External source, model files, and outputs
+/third_party/
+/weights/
+/checkpoints/
+/results/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+*.log

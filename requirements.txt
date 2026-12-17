@@ -1,0 +1,6 @@
+numpy
+Pillow>=9.1
+torch>=2.7.1
+torchvision
+torchmetrics
+termcolor
