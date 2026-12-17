@@ -1,0 +1,45 @@
+{
+  "description": "fixed 50/50 probability ensemble; threshold=0.5",
+  "split": "val",
+  "test_data_used": false,
+  "feature_extraction_performed": false,
+  "training_performed": false,
+  "overall": {
+    "Baseline": {
+      "n": 382,
+      "micro_f1": 0.44553378626442386,
+      "micro_iou": 0.2866152910417722,
+      "micro_precision": 0.4061228161715756,
+      "micro_recall": 0.49341584656211884,
+      "macro_f1": 0.24161808149446237,
+      "empty_predictions": 59
+    },
+    "HFlip": {
+      "n": 382,
+      "micro_f1": 0.448892491818978,
+      "micro_iou": 0.28940127583122366,
+      "micro_precision": 0.3907539886078341,
+      "micro_recall": 0.5273552775968278,
+      "macro_f1": 0.23961918069165278,
+      "empty_predictions": 60
+    },
+    "Ensemble50_50": {
+      "n": 382,
+      "micro_f1": 0.47366608299222984,
+      "micro_iou": 0.3103292652506906,
+      "micro_precision": 0.45880903485150326,
+      "micro_recall": 0.4895175264102082,
+      "macro_f1": 0.24555139540669704,
+      "empty_predictions": 86
+    }
+  },
+  "comparison": {
+    "ensemble_better_than_baseline_images": 123,
+    "ensemble_worse_than_baseline_images": 93,
+    "ensemble_better_than_hflip_images": 132,
+    "ensemble_worse_than_hflip_images": 94,
+    "ensemble_better_than_both_images": 62,
+    "ensemble_worse_than_both_images": 6
+  },
+  "important_note": "All three scores are on the same repeatedly used development validation split; ensemble improvements are exploratory, not independent evidence of test generalization."
+}

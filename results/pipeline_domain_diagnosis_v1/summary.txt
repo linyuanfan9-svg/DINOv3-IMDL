@@ -1,0 +1,31 @@
+
+[extension]
+ tif                Train=2488 Val=298 ValF1=0.4393 ValRecall=0.4956
+ jpg                Train=1875 Val= 84 ValF1=0.4649 ValRecall=0.4870
+
+[filename_type]
+ S                  Train=2584 Val=362 ValF1=0.4285 ValRecall=0.4852
+ D                  Train=1779 Val= 20 ValF1=0.6044 ValRecall=0.5555
+
+[filename_category]
+ nat                Train= 751 Val= 55 ValF1=0.4912 ValRecall=0.4627
+ art                Train= 555 Val= 53 ValF1=0.4588 ValRecall=0.5380
+ ani                Train= 419 Val= 50 ValF1=0.5460 ValRecall=0.6001
+ pla                Train= 402 Val= 48 ValF1=0.3960 ValRecall=0.4528
+ cha                Train= 559 Val= 43 ValF1=0.4720 ValRecall=0.5379
+ sec                Train= 517 Val= 41 ValF1=0.2823 ValRecall=0.3600
+ arc                Train= 539 Val= 40 ValF1=0.2918 ValRecall=0.3645
+ txt                Train= 146 Val= 31 ValF1=0.5317 ValRecall=0.5605
+ ind                Train= 475 Val= 21 ValF1=0.1494 ValRecall=0.2203
+
+[area_group]
+ 1%-5%              Train=1710 Val=163 ValF1=0.2710 ValRecall=0.3385
+ <1%                Train= 886 Val=118 ValF1=0.0417 ValRecall=0.1399
+ 5%-20%             Train=1145 Val= 78 ValF1=0.4571 ValRecall=0.4890
+ >=20%              Train= 622 Val= 23 ValF1=0.6429 ValRecall=0.5901
+
+[type_x_area]
+ S / 1%-5%          Train=1107 Val=154 ValF1=0.2549 ValRecall=0.3199
+ S / <1%            Train= 686 Val=118 ValF1=0.0417 ValRecall=0.1399
+ S / 5%-20%         Train= 553 Val= 72 ValF1=0.4564 ValRecall=0.4912
+ S / >=20%          Train= 238 Val= 18 ValF1=0.6307 ValRecall=0.5899

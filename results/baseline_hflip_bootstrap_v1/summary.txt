@@ -1,0 +1,13 @@
+Baseline/HFlip/等权融合：配对 Bootstrap 验证集不确定性分析
+图像数：382；重采样次数：5000；随机种子：42
+同一次重采样使用相同的图片索引，分别计算各模型的 Micro-F1。
+
+Baseline        : F1=0.4455; 95% bootstrap interval=[0.3882, 0.4969]
+HFlip           : F1=0.4489; 95% bootstrap interval=[0.3937, 0.4960]
+Ensemble50_50   : F1=0.4737; 95% bootstrap interval=[0.4135, 0.5259]
+
+Ensemble minus Baseline: ΔF1=+0.0281; 95% bootstrap interval=[+0.0168, +0.0389]
+Ensemble minus HFlip: ΔF1=+0.0248; 95% bootstrap interval=[+0.0007, +0.0493]
+
+说明：这不是经过独立评估集确认的泛化改进；
+       不能通过继续微调融合权重/阈值来使用同一验证集。

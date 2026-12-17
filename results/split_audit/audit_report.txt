@@ -1,0 +1,78 @@
+﻿总图片数: 5123
+来源组总数: 986
+最大来源组: 3020
+
+前10个来源组大小:
+[3020, 29, 21, 17, 16, 13, 13, 11, 11, 10]
+
+最大组中的高频来源标识:
+nat00095: 43
+cha00070: 40
+nat00097: 39
+nat00059: 38
+ani00070: 38
+ani00005: 37
+cha00063: 36
+cha00062: 34
+ani00058: 32
+ani00100: 32
+nat00013: 29
+cha00086: 27
+art00092: 27
+nat10156: 25
+cha00026: 24
+nat00099: 23
+cha00040: 23
+nat10123: 22
+nat10124: 22
+pla00050: 22
+ani00097: 21
+cha00067: 21
+nat00062: 20
+art00025: 20
+ani00013: 20
+sec00097: 20
+pla00020: 19
+cha00028: 18
+art00014: 18
+sec00098: 18
+
+数据划分检查:
+未分配图片: 0
+不存在文件名: 0
+跨集合重复文件名: 0
+跨集合重复来源标识: 0
+最大组分布:
+{'train': 3020}
+
+最大组部分文件示例:
+Tp_D_CND_M_N_ani00018_sec00096_00138.tif
+Tp_D_CND_M_N_art00076_art00077_10289.tif
+Tp_D_CND_M_N_art00077_art00076_10290.tif
+Tp_D_CND_S_N_ani00073_ani00068_00193.tif
+Tp_D_CNN_M_B_nat00056_nat00099_11105.jpg
+Tp_D_CNN_M_B_nat10139_nat00059_11949.jpg
+Tp_D_CNN_M_B_nat10139_nat00097_11948.jpg
+Tp_D_CNN_M_N_ani00023_ani00024_10205.tif
+Tp_D_CNN_M_N_ani00052_ani00054_11130.jpg
+Tp_D_CNN_M_N_ani00057_ani00055_11149.jpg
+Tp_D_CNN_M_N_arc00086_xxx00001_00306.tif
+Tp_D_CNN_M_N_art00052_arc00030_11853.jpg
+Tp_D_CNN_M_N_cha00026_cha00028_11784.jpg
+Tp_D_CNN_M_N_nat00013_cha00042_11093.jpg
+Tp_D_CNN_M_N_nat00041_nat10123_11439.jpg
+Tp_D_CNN_M_N_nat00089_nat00062_10577.jpg
+Tp_D_CNN_M_N_nat10139_nat00095_11947.jpg
+Tp_D_CNN_M_N_nat10156_ani00024_12016.jpg
+Tp_D_CNN_M_N_sec00011_cha00085_11227.jpg
+Tp_D_CNN_M_N_sec10107_sec10101_10299.tif
+Tp_D_CNN_M_N_sec10110_sec10101_10298.tif
+Tp_D_CNN_M_N_txt00049_txt00050_10374.tif
+Tp_D_CNN_M_N_txt00054_txt00050_10375.tif
+Tp_D_CNN_S_B_art10110_cha10110_11564.jpg
+Tp_D_CNN_S_B_ind00018_ind00089_00007.tif
+Tp_D_CNN_S_B_sec00023_sec00022_00044.tif
+Tp_D_CNN_S_N_ani00053_ani00051_11148.jpg
+Tp_D_CNN_S_N_ani00087_ani00088_10102.tif
+Tp_D_CNN_S_N_art00001_ani00074_10442.tif
+Tp_D_CNN_S_N_art00011_art00014_11841.jpg

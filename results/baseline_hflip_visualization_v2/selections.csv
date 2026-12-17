@@ -1,0 +1,13 @@
+﻿index,name,selection_reason,area_group,baseline_f1,hflip_f1,ensemble_f1,delta_ensemble_minus_baseline,delta_ensemble_minus_hflip
+1,Tp_S_NRN_S_N_nat20034_nat20034_01538.tif,Better than both,<1%,0.37796976,0.4320361,0.62513661,0.24716685,0.19310052
+2,Tp_S_NNN_S_B_txt00079_txt00079_01288.tif,Better than both,5%-20%,0.48143337,0.49765437,0.63779209,0.15635872,0.14013772
+3,Tp_S_NRN_S_N_ind20010_ind20010_01751.tif,Better than both,1%-5%,0.53476821,0.36818932,0.65674603,0.12197782,0.28855671
+4,Tp_S_NND_S_N_ind20023_ind20023_01764.tif,Worse than both,1%-5%,0.04502814,0.02224419,0.0,-0.04502814,-0.02224419
+5,Tp_S_NNN_S_B_sec20006_sec20006_01441.tif,Worse than both,1%-5%,0.30596634,0.20405311,0.18678526,-0.11918108,-0.01726785
+6,Tp_S_CNN_S_N_pla00055_pla00055_00589.tif,Worse than both,5%-20%,0.24923516,0.24518007,0.23695476,-0.0122804,-0.0082253
+7,Tp_S_NNN_S_N_nat20012_nat20012_02212.tif,Random: GT area <1%,<1%,0.0,0.0,0.0,0.0,0.0
+8,Tp_S_NRN_S_N_sec20016_sec20016_01606.tif,Random: GT area <1%,<1%,0.0,0.4064603,0.0,0.0,-0.4064603
+9,Tp_S_NNN_S_N_sec20088_sec20088_01678.tif,Random: GT area <1%,<1%,0.0,0.0,0.0,0.0,0.0
+10,Tp_S_CRN_S_N_sec20046_sec20046_02146.tif,Random: GT area 1%-5%,1%-5%,0.0,0.0,0.0,0.0,0.0
+11,Tp_S_NRN_S_N_ani10133_ani10133_12478.jpg,Random: GT area 5%-20%,5%-20%,0.90734127,0.71734862,0.89143523,-0.01590604,0.17408661
+12,Tp_S_NNN_S_B_txt00003_txt00003_01262.tif,Random: GT area >=20%,>=20%,0.66529884,0.58861464,0.64910712,-0.01619172,0.06049248

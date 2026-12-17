@@ -1,0 +1,46 @@
+{
+  "split": "test",
+  "test_count": 378,
+  "fixed_threshold": 0.5,
+  "fixed_ensemble_weights": [
+    0.5,
+    0.5
+  ],
+  "checkpoint_paths": {
+    "Baseline": "D:\\DINOv3-IMDL\\checkpoints\\baseline_best.pth",
+    "HFlip": "D:\\DINOv3-IMDL\\checkpoints\\baseline_hflip_best.pth"
+  },
+  "overall": {
+    "Baseline": {
+      "n": 378,
+      "micro_f1": 0.4516412106907534,
+      "micro_iou": 0.29169028122496043,
+      "micro_precision": 0.4024754444272164,
+      "micro_recall": 0.5144905679889005,
+      "macro_f1": 0.24418466055955051,
+      "empty_predictions": 45
+    },
+    "HFlip": {
+      "n": 378,
+      "micro_f1": 0.4935452472735047,
+      "micro_iou": 0.32762035924427824,
+      "micro_precision": 0.43404003473482466,
+      "micro_recall": 0.5719585565200477,
+      "macro_f1": 0.2442439124387329,
+      "empty_predictions": 41
+    },
+    "Ensemble50_50": {
+      "n": 378,
+      "micro_f1": 0.48479962324495324,
+      "micro_iou": 0.31995743314372727,
+      "micro_precision": 0.45731735936089557,
+      "micro_recall": 0.5157961410191225,
+      "macro_f1": 0.24749821419774046,
+      "empty_predictions": 56
+    }
+  },
+  "difference_ensemble_minus_baseline": 0.03315841255419982,
+  "difference_ensemble_minus_hflip": -0.008745624028551446,
+  "source_independence_warning": "Prior audit flagged 79 cross-split similarity candidates, including 25 unique Test filenames. They were not removed or adjudicated. Independent-source claims are not warranted.",
+  "test_tuning_performed": false
+}

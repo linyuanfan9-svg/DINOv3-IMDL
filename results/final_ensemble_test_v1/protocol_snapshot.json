@@ -1,0 +1,35 @@
+{
+  "status": "COMPLETE",
+  "started_utc": "2026-12-11T02:59:01.209401+00:00",
+  "frozen_protocol_source": "D:\\DINOv3-IMDL\\results\\final_ensemble_preflight_v1\\frozen_protocol.json",
+  "frozen_protocol_sha256": "0696e780d9c29fff3bc810b2edd29f6da0a19ea3ebce353855d674a7063e751a",
+  "model_weights_sha256": {
+    "Baseline": "ee920c086682a2350c52af2b6caa787ec84ad8009130bf073d5c7066c0e691ec",
+    "HFlip": "7b4dcf2a65b041974aafeeaf1dfb92f88b8c8616ca6ca9ef7d69402c3b74aaa4"
+  },
+  "split_sha256": {
+    "train": "edaceb9d8cc1148cd3df568168a4cfdaa7f52c035e0d622c64a3901eb64b590a",
+    "val": "2be1749574a81f156f6cb264dafba7cb3a7d1442194aa0c520ffe38011090eaa",
+    "test": "a497f35878d1d18430406b20a7af75dc65b76456cb6dd8ed5844f6bc88ed63bc"
+  },
+  "test_count": 378,
+  "backbone": "DINOv3 ViT-S/16 frozen",
+  "layers": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "resolution": 256,
+  "fusion": "(sigmoid(Baseline)+sigmoid(HFlip))*0.5",
+  "threshold": 0.5,
+  "batch_size_decoder": 8,
+  "validation_selection_f1": {
+    "Baseline": 0.44553379,
+    "HFlip": 0.44889249,
+    "Ensemble50_50": 0.47366608
+  },
+  "test_used_for_tuning": false,
+  "source_independence": "Old cross-split dHash candidates remain unreviewed. Report this limitation; do NOT claim a strictly source-independent test.",
+  "finished_utc": "2026-12-11T02:59:09.750394+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "train_macro": 0.6967611825401384,
+  "val_macro": 0.24161808149446243,
+  "train_macro_reweighted_to_val_mix": 0.5859448813465167,
+  "raw_macro_gap": 0.455143101045676,
+  "composition_component": 0.11081630119362174,
+  "within_group_component": 0.3443267998520543
+}

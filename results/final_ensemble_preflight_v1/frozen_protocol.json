@@ -1,0 +1,53 @@
+{
+  "algorithm": "frozen DINOv3 ViT-S/16 + Baseline/HFlip decoders",
+  "layers": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "input_size": [
+    256,
+    256
+  ],
+  "method": "0.5*sigmoid(Baseline) + 0.5*sigmoid(HFlip)",
+  "prediction_threshold": 0.5,
+  "weights_sha256": {
+    "Baseline": "ee920c086682a2350c52af2b6caa787ec84ad8009130bf073d5c7066c0e691ec",
+    "HFlip": "7b4dcf2a65b041974aafeeaf1dfb92f88b8c8616ca6ca9ef7d69402c3b74aaa4"
+  },
+  "split_sha256": {
+    "train": "edaceb9d8cc1148cd3df568168a4cfdaa7f52c035e0d622c64a3901eb64b590a",
+    "val": "2be1749574a81f156f6cb264dafba7cb3a7d1442194aa0c520ffe38011090eaa",
+    "test": "a497f35878d1d18430406b20a7af75dc65b76456cb6dd8ed5844f6bc88ed63bc"
+  },
+  "val_meta_sha256": "cc2eb5421d60157596aec82fbc05ebc5dfb567240d0495a075caa3dfa5a848de",
+  "val_per_image_sha256": "1e12e6f227263b23a768fc5afac99d9473d383e6b923f60d1db158f11f3f178e",
+  "reference_val_micro_f1": {
+    "Baseline": 0.44553379,
+    "HFlip": 0.44889249,
+    "Ensemble50_50": 0.47366608
+  },
+  "split_counts": {
+    "train": 4363,
+    "val": 382,
+    "test": 378
+  },
+  "test_evaluation_performed": false,
+  "read_test_images_or_masks": false,
+  "preflight_readiness": "HOLD_SOURCE_REVIEW",
+  "source_review": {
+    "status": "parsed",
+    "path": "D:\\DINOv3-IMDL\\results\\data_audit\\cross_split_candidates.csv",
+    "note": "该统计只是相似候选；需要对可能同源的候选进行人工确认。未发现候选也不能证明完全没有同源关系。",
+    "total_candidates": 79
+  },
+  "candidate_test_file_count": 25,
+  "candidate_val_file_count": 33,
+  "limitations": [
+    "Historical cross-split dHash candidates are not ground-truth same-source annotations.",
+    "A nonzero candidate count requires source review before calling test independent.",
+    "Even zero identified candidates cannot prove full source independence.",
+    "Do not optimize models or threshold based on final test outputs."
+  ]
+}

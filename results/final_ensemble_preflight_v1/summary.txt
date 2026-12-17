@@ -1,0 +1,17 @@
+最终测试前检查及固定方案
+状态: HOLD_SOURCE_REVIEW
+Train/Val/Test: 4363 / 382 / 378；跨集合无相同文件名。
+原始验证 F1：Baseline=0.4455; HFlip=0.4489; Ensemble50_50=0.4737
+算法固定：Baseline/HFlip 概率 50:50；阈值 0.5；输入 256x256。
+本次只读取 test.txt 的文件名；没有读取 Test 的图像或 GT。
+历史相似候选 CSV：D:\DINOv3-IMDL\results\data_audit\cross_split_candidates.csv
+跨集合候选对：79
+涉及 Test 文件：25
+该统计只是相似候选；需要对可能同源的候选进行人工确认。未发现候选也不能证明完全没有同源关系。
+
+如果状态为 HOLD_SOURCE_REVIEW：
+  先核实 Test 涉及的同源候选；不要把当前旧划分称为严格独立测试集。
+如果确认同源，需要另建来源可靠的评估划分或独立数据集。
+不应依据 Test 的 F1 调整阈值、融合权重或选择样本。
+
+输出目录: D:\DINOv3-IMDL\results\final_ensemble_preflight_v1

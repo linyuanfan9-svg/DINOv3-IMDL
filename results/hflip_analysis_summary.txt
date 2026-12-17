@@ -1,0 +1,23 @@
+DINOv3 Baseline vs HFlip analysis
+Data: train 4363 (original images), val 382; test not used
+All area and train/val comparisons: threshold=0.5
+
+Baseline:
+  Best checkpoint epoch: 19
+  Train raw micro-F1@0.5: 0.854141
+  Val micro-F1@0.5: 0.445534
+  Train-val gap: 0.408608
+  Best VAL sweep threshold: 0.35
+  Best VAL sweep micro-F1: 0.450797
+
+HFlip:
+  Best checkpoint epoch: 12
+  Train raw micro-F1@0.5: 0.755254
+  Val micro-F1@0.5: 0.448892
+  Train-val gap: 0.306361
+  Best VAL sweep threshold: 0.45
+  Best VAL sweep micro-F1: 0.448946
+
+Caution: Sweep best thresholds are chosen on validation, not on test.
+A single training run cannot establish statistically robust improvement.
+Train F1 evaluates original training views, not augmented HFlip views.

@@ -1,0 +1,19 @@
+{
+  "experiment": "Baseline + native-resolution mask-guided zoom",
+  "seed": 42,
+  "epochs": 30,
+  "patience": 7,
+  "batch_size": 8,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "zoom_probability_for_eligible": 0.5,
+  "zoom_eligible": 2377,
+  "train_count": 4363,
+  "val_count": 382,
+  "original_cache_meta_sha256": "dd84fc3b3d52fc25334af8be2691d6be7e3350852c1c812b67da24114ca759ab",
+  "zoom_cache_meta_sha256": "ad8af4515b5f275caf619d30ad171eb7fa2983f2f3dcaa52131d9e1c23a73e78",
+  "threshold": 0.5,
+  "initial_decoder": "from scratch, same seed as Baseline",
+  "validation": "whole images only, no GT-guided crop",
+  "limitations": "Potential source overlap candidates in current train/val split"
+}

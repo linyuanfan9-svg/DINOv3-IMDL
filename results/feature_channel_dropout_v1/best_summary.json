@@ -1,0 +1,149 @@
+{
+  "experiment": "feature_channel_dropout_v1",
+  "best_epoch": 16,
+  "threshold": 0.5,
+  "train": {
+    "loss": 0.5270599080230456,
+    "micro_f1": 0.7884495050524182,
+    "micro_iou": 0.6507772547165115,
+    "macro_f1": 0.6195723382374556,
+    "pred_ratio": 0.10515841218055237,
+    "gt_ratio": 0.09474177582395642
+  },
+  "val": {
+    "loss": 1.0042126403429121,
+    "micro_f1": 0.4371772327175974,
+    "micro_iou": 0.2797356436506273,
+    "macro_f1": 0.22304017630878506,
+    "pred_ratio": 0.060165804718177354,
+    "gt_ratio": 0.05481923687520451
+  },
+  "train_val_micro_f1_gap": 0.3512722723348208,
+  "baseline_val_micro_f1": 0.4455,
+  "hflip_val_micro_f1": 0.4489,
+  "lora_val_micro_f1": 0.4492,
+  "baseline_train_micro_f1": 0.8541,
+  "by_area": [
+    {
+      "filename_type": "D",
+      "area_group": "1%-5%",
+      "n": 9,
+      "micro_f1": 0.3569432398573769,
+      "micro_precision": 0.27402124700381736,
+      "micro_recall": 0.5118284324563342,
+      "empty_pred": 0,
+      "recall_lt10pct": 1
+    },
+    {
+      "filename_type": "D",
+      "area_group": "5%-20%",
+      "n": 6,
+      "micro_f1": 0.44530315576409973,
+      "micro_precision": 0.4948369287393927,
+      "micro_recall": 0.4047838086476541,
+      "empty_pred": 1,
+      "recall_lt10pct": 2
+    },
+    {
+      "filename_type": "D",
+      "area_group": ">=20%",
+      "n": 5,
+      "micro_f1": 0.7574088157642535,
+      "micro_precision": 0.9088467473884141,
+      "micro_recall": 0.6492299212431498,
+      "empty_pred": 0,
+      "recall_lt10pct": 0
+    },
+    {
+      "filename_type": "S",
+      "area_group": "<1%",
+      "n": 118,
+      "micro_f1": 0.04358286870982634,
+      "micro_precision": 0.026724227098769128,
+      "micro_recall": 0.1180587287463024,
+      "empty_pred": 31,
+      "recall_lt10pct": 96
+    },
+    {
+      "filename_type": "S",
+      "area_group": "1%-5%",
+      "n": 154,
+      "micro_f1": 0.24640517646783341,
+      "micro_precision": 0.24130708962354291,
+      "micro_recall": 0.2517233268081476,
+      "empty_pred": 31,
+      "recall_lt10pct": 92
+    },
+    {
+      "filename_type": "S",
+      "area_group": "5%-20%",
+      "n": 72,
+      "micro_f1": 0.4470896667569339,
+      "micro_precision": 0.48253436649309284,
+      "micro_recall": 0.41649584544924967,
+      "empty_pred": 9,
+      "recall_lt10pct": 20
+    },
+    {
+      "filename_type": "S",
+      "area_group": ">=20%",
+      "n": 18,
+      "micro_f1": 0.5584872340623286,
+      "micro_precision": 0.53038156134039,
+      "micro_recall": 0.5897383049889292,
+      "empty_pred": 0,
+      "recall_lt10pct": 4
+    },
+    {
+      "filename_type": "all",
+      "area_group": "<1%",
+      "n": 118,
+      "micro_f1": 0.04358286870982634,
+      "micro_precision": 0.026724227098769128,
+      "micro_recall": 0.1180587287463024,
+      "empty_pred": 31,
+      "recall_lt10pct": 96
+    },
+    {
+      "filename_type": "all",
+      "area_group": "1%-5%",
+      "n": 163,
+      "micro_f1": 0.25656763968970053,
+      "micro_precision": 0.24504896037475926,
+      "micro_recall": 0.26922261681200377,
+      "empty_pred": 31,
+      "recall_lt10pct": 93
+    },
+    {
+      "filename_type": "all",
+      "area_group": "5%-20%",
+      "n": 78,
+      "micro_f1": 0.44690720256909916,
+      "micro_precision": 0.48375834079257873,
+      "micro_recall": 0.41527305113937757,
+      "empty_pred": 10,
+      "recall_lt10pct": 22
+    },
+    {
+      "filename_type": "all",
+      "area_group": ">=20%",
+      "n": 23,
+      "micro_f1": 0.5844819548124944,
+      "micro_precision": 0.5706203636799642,
+      "micro_recall": 0.5990337684191,
+      "empty_pred": 0,
+      "recall_lt10pct": 4
+    },
+    {
+      "filename_type": "overall",
+      "area_group": "all",
+      "n": 382,
+      "micro_f1": 0.4371772327175989,
+      "micro_precision": 0.41775259653865665,
+      "micro_recall": 0.4584963705546399,
+      "empty_pred": 72,
+      "recall_lt10pct": 215
+    }
+  ],
+  "test_set_used": false
+}

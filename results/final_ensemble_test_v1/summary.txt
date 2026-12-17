@@ -1,0 +1,22 @@
+=== FIXED FINAL TEST / 378 CASIA2 tampered images ===
+Weights locked via SHA256; DINOv3 frozen; equal probability average;
+Threshold=0.5, Decoder Batch=8. No Test tuning or data removal.
+
+Baseline         | n=378 | Micro-F1=0.4516 | Micro-IoU=0.2917 | Precision=0.4025 | Recall=0.5145 | Macro-F1=0.2442
+HFlip            | n=378 | Micro-F1=0.4935 | Micro-IoU=0.3276 | Precision=0.4340 | Recall=0.5720 | Macro-F1=0.2442
+Ensemble50_50    | n=378 | Micro-F1=0.4848 | Micro-IoU=0.3200 | Precision=0.4573 | Recall=0.5158 | Macro-F1=0.2475
+
+Ensemble - Baseline Micro-F1: +0.0332
+Ensemble - HFlip Micro-F1: -0.0087
+
+Test area groups (Micro-F1):
+<1%    n=114 | B=0.0510 | H=0.0808 | Ensemble=0.0602
+1%-5%  n=155 | B=0.2192 | H=0.2136 | Ensemble=0.2374
+5%-20% n= 75 | B=0.4473 | H=0.4796 | Ensemble=0.4668
+>=20%  n= 34 | B=0.6149 | H=0.6364 | Ensemble=0.6297
+
+IMPORTANT LIMITATION:
+  Historical dHash audit had 79 cross-split visual-similarity pairs,
+  involving 25 Test images; their source relationships are unverified.
+  No items were excluded; report this limitation alongside Test metrics.
+  Do not use Test metrics to change the model, threshold or ensemble.

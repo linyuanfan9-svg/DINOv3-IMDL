@@ -1,0 +1,67 @@
+{
+  "dataset_samples": 5123,
+  "readable_images": 5123,
+  "split_counts": {
+    "train": 4363,
+    "val": 382,
+    "test": 378
+  },
+  "area_by_split": {
+    "train": {
+      "count": 4363,
+      "mean_area_ratio": 0.09474177582395642,
+      "median_area_ratio": 0.0339813232421875,
+      "groups": {
+        "20%-60%": 583,
+        "5%-20%": 1145,
+        "1%-5%": 1710,
+        "<1%": 886,
+        ">=60%": 39
+      }
+    },
+    "val": {
+      "count": 382,
+      "mean_area_ratio": 0.05481923687520451,
+      "median_area_ratio": 0.020263671875,
+      "groups": {
+        "1%-5%": 163,
+        "5%-20%": 78,
+        "20%-60%": 23,
+        "<1%": 118
+      }
+    },
+    "test": {
+      "count": 378,
+      "mean_area_ratio": 0.06557944968894676,
+      "median_area_ratio": 0.021026611328125,
+      "groups": {
+        "20%-60%": 34,
+        "1%-5%": 155,
+        "<1%": 114,
+        "5%-20%": 75
+      }
+    }
+  },
+  "issue_count": 0,
+  "issues_first_30": [],
+  "duplicate_candidates": {
+    "cross_split_pairs": 79,
+    "within_split_pairs": 2200,
+    "cross_split_by_pair": {
+      "test-train": 30,
+      "train-val": 43,
+      "test-val": 6
+    },
+    "cross_split_by_type": {
+      "near_dhash": 79
+    },
+    "csv_rows_limited_to": 500
+  },
+  "limitations": [
+    "dHash<=3 是近重复候选，不是同源/泄漏的自动判定。",
+    "哈希无法可靠检测裁剪较大、修改较多但同源的图片。",
+    "掩码对齐是否合理需要查看标注叠加图。",
+    "3020张来源组需结合生成该分组的原始脚本单独检查。",
+    "测试集仅做完整性和重复检查，不参与训练或阈值调整。"
+  ]
+}

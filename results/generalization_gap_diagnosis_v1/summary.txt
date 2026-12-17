@@ -1,0 +1,34 @@
+Baseline 泛化差距分层诊断
+同一模型 checkpoint、同一阈值 0.5、同一缓存特征、同一评价代码。
+没有训练新模型，也没有重新提取 DINOv3 特征。
+
+Train | n=4363 | Micro-F1=0.8541 | Macro-F1=0.6968 | Precision=0.8297 | Recall=0.8801
+Val   | n=382 | Micro-F1=0.4455 | Macro-F1=0.2416 | Precision=0.4061 | Recall=0.4934
+Micro-F1 差距(Train-Val): +0.4086
+GT 全空数量: Train=0, Val=0
+
+[S/D x GT area: 同组 Train 与 Val Micro-F1]
+ D / <1%         | Train= 200 F1=0.6024 | Val=  0 F1=N/A
+ D / 1%-5%       | Train= 603 F1=0.8012 | Val=  9 F1=0.5101 [Val n < 10]
+ D / 5%-20%      | Train= 592 F1=0.9010 | Val=  6 F1=0.4636 [Val n < 10]
+ D / >=20%       | Train= 384 F1=0.9407 | Val=  5 F1=0.7180 [Val n < 10]
+ S / <1%         | Train= 686 F1=0.4061 | Val=118 F1=0.0417
+ S / 1%-5%       | Train=1107 F1=0.6807 | Val=154 F1=0.2549
+ S / 5%-20%      | Train= 553 F1=0.7777 | Val= 72 F1=0.4564
+ S / >=20%       | Train= 238 F1=0.8155 | Val= 18 F1=0.6307
+
+[Macro-F1 分布标准化：描述性分解，不是因果归因]
+train_macro: +0.696761
+val_macro: +0.241618
+train_macro_reweighted_to_val_mix: +0.585945
+raw_macro_gap: +0.455143
+composition_component: +0.110816
+within_group_component: +0.344327
+raw_macro_gap = composition_component + within_group_component
+注意：这里只针对每图等权 Macro-F1 做分解；Micro-F1 不能如此分解。
+
+解释规则：
+1. 同组 Train 高、Val 低：不只是组间数量比例变化，还有组内泛化差距。
+2. 组间构成差异大：说明样本比例变化对 Macro-F1 有影响。
+3. D/少量验证样本的统计很不稳定，请谨慎解读。
+4. 分组相关性不等于因果；来源组及近重复跨集问题仍需独立核验。

@@ -1,0 +1,49 @@
+{
+  "input": "D:\\DINOv3-IMDL\\results\\baseline_hflip_ensemble_v1\\val_per_image.csv",
+  "input_sha256": "1e12e6f227263b23a768fc5afac99d9473d383e6b923f60d1db158f11f3f178e",
+  "images": 382,
+  "seed": 42,
+  "paired_image_bootstrap_replicates": 5000,
+  "methods": {
+    "Baseline": {
+      "observed_micro_f1": 0.44553378626442386,
+      "bootstrap_95pct_percentile_CI": [
+        0.38818221916362255,
+        0.49688402841110674
+      ]
+    },
+    "HFlip": {
+      "observed_micro_f1": 0.448892491818978,
+      "bootstrap_95pct_percentile_CI": [
+        0.39368079383627685,
+        0.49602831001585296
+      ]
+    },
+    "Ensemble50_50": {
+      "observed_micro_f1": 0.47366608299222984,
+      "bootstrap_95pct_percentile_CI": [
+        0.41346477008059257,
+        0.5258630234829211
+      ]
+    }
+  },
+  "paired_comparisons": {
+    "Ensemble minus Baseline": {
+      "observed_difference": 0.028132296727805983,
+      "bootstrap_95pct_percentile_CI": [
+        0.016808435526076925,
+        0.0388977213344937
+      ],
+      "fraction_of_bootstrap_differences_le_zero": 0.0
+    },
+    "Ensemble minus HFlip": {
+      "observed_difference": 0.02477359117325184,
+      "bootstrap_95pct_percentile_CI": [
+        0.0006690740595103143,
+        0.04932463197557628
+      ],
+      "fraction_of_bootstrap_differences_le_zero": 0.0224
+    }
+  },
+  "warning": "区间仅反映当前验证集按图像重采样的不确定性。由于同一 Val 已被反复用于模型选择，且存在同源近重复候选，不能将区间解释为独立测试集上的提升或严格因果显著性。"
+}
